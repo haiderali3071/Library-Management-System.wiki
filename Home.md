@@ -1,6 +1,6 @@
 Welcome to the Library-Management-System wiki!
 
-If you want to just use this software for personal use then you can download this code and simply run Library Management System.jar which you can easily find in the main folder. As this is developed in Java, so this can execute on cross-platform OS.
+If you want to just use this software for personal use then you can download this code and simply run Library Management System.jar file which you can easily find in the main folder. As this is developed in Java, so this can execute on cross-platforms. If you want to play with code you can easily find it in the "src" folder.
 
 Following are shots of the system's interface.
 
